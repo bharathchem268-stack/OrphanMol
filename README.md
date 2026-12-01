@@ -1,5 +1,5 @@
 # OrphanMol
-
+[![DOI](https://zenodo.org/badge/github/1479590827.svg)](https://doi.org/10.5281/zenodo.24730989)
 ### A Literature-Derived Machine-Learning Framework for Functional Rediscovery of Previously Synthesized Molecules
 
 **Search Before Synthesis — Find the molecule you need among the molecules already made.**
